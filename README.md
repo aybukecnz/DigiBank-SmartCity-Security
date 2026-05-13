@@ -51,8 +51,9 @@ The Python-based prototype, utilizing the **Chain of Responsibility**, successfu
 * **Attack Simulation:** Volumetric SYN Flood via **hping3 (Kali Linux)**.
 * **Response:** Automated `[FIREWALL_ALERT]` status and real-time telemetry updates in the SOC Dashboard.
 
-![SOC Monitoring](./docs/figures/fig10.png)
-(./docs/figures/fig11.png)
+### SOC Dashboard Monitoring
+![SOC Normal State](./docs/figures/fig10.png)
+![SOC Mitigation State](./docs/figures/fig11.png)
 
 ---
 
@@ -62,6 +63,11 @@ The Python-based prototype, utilizing the **Chain of Responsibility**, successfu
 * Python 3.10+
 * CustomTkinter
 * Psutil
+
+### Installation
+1. Clone the repository: 
+   ```bash
+   git clone [https://github.com/aybukecnz/DigiBank-SmartCity-Security.git](https://github.com/aybukecnz/DigiBank-SmartCity-Security.git)
 
 ### Installation
 1. Clone the repository: 
