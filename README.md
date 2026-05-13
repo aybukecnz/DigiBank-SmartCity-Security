@@ -52,6 +52,7 @@ The Python-based prototype, utilizing the **Chain of Responsibility**, successfu
 * **Response:** Automated `[FIREWALL_ALERT]` status and real-time telemetry updates in the SOC Dashboard.
 
 ![SOC Monitoring](./docs/figures/fig10.png)
+(./docs/figures/fig11.png)
 
 ---
 
