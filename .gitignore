@@ -1,0 +1,21 @@
+# Python önbellek dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Sanal ortam (Virtual Environment)
+venv/
+env/
+ENV/
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
+
+# IDE dosyaları (PyCharm, VS Code vb.)
+.idea/
+.vscode/
+
+# Projeye özel geçici dosyalar
+security_audit.txt
+*.log
